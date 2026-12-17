@@ -87,4 +87,4 @@ Unity 编译完成后，菜单栏会出现 **Tools → 雪覆盖工具 (Snow Cov
 
 ## License
 
-MIT
+本仓库未附带开源许可证，默认保留所有权利（All rights reserved）。
